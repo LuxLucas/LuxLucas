@@ -6,7 +6,7 @@ Olá, Mundo. Meu nome é Lucas e, como podem ver, gosto do significado.
   <!-- My GitHub Status -->
     <picture>
       <source
-        srcset="https://github-readme-stats-fast.vercel.app/api?username=luxlucas&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true"
+        srcset="https://github-readme-stats-fast.vercel.app/api?username=luxlucas&show_icons=true&theme=github_dark&hide_border=true"
         media="(prefers-color-scheme: dark)"
       />
       <source
